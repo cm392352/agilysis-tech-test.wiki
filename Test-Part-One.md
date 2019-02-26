@@ -1,6 +1,6 @@
 Arrays are the most fundamental data structure in computer science. An array is a bounded row of labelled containers, starting at 0, where you can quickly insert, remove or look up items based on their index within the array. 
 
-## Task Description - Return the products of an array as an array
+## Task Description - Return the products of an array
 
 Given an array of _natural numbers_, generate an array containing the product of all other elements within the array.
 
