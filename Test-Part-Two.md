@@ -15,6 +15,8 @@ Bodgit and Scarper Ltd commenced some work on a dashboard Website for us, but re
 
 In your cloned repo you will find the following folder: `/public`. Contained within here are a few more folders `css`, `home` and `js`. There are also three `php` files - `index.php` and `register.php` in the root and `index.php` under `home`. 
 
+You will need to make use of an external API for this task which can be found here: https://fibonacciservice.azurewebsites.net/api/fibonacci/{n} where {n} is the length of the Fibonacci sequence to return. 
+
 The high-level overview of tasks to be completed is as listed below.
 1. Secure the `/home/index.php` page so that only registered and authenticated users can access this page. 
 1. Design and implement a suitable database schema in the database provided to you in your introductory email to support user registration and user accounts.
