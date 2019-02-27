@@ -63,4 +63,29 @@ So that nobody else who uses my computer can pretend to be me.
 _Acceptance criteria_
 1. Clicking "Log out" from `home/index.php` will log the user out and redirect them to `/index.php`. 
 
+### Story 05
+As a website user
+I want to be able to view the first 21 numbers of the Fibonacci sequence from the API on the chart on `home/index.php`
+So that I can wow others with my maths knowledge.
 
+_Acceptance criteria_
+1. On loading the page, a call should be made to the following endpoint: https://fibonacciservice.azurewebsites.net/api/fibonacci/n where n is the length of the Fibonacci sequence to return. 
+2. The first 21 numbers returned from the service should be plotted on the chart.
+
+### Story 06
+As a website user
+I want to be able to view the first 21 numbers of the Fibonacci sequence from the API on the table on `home/index.php`
+So that I can wow others with my maths knowledge.
+
+_Acceptance criteria_
+1. On loading the page, a call should be made to the following endpoint: https://fibonacciservice.azurewebsites.net/api/fibonacci/n where n is the length of the Fibonacci sequence to return. 
+2. The first 21 numbers returned from the service should be listed in the table.
+
+### Bonus Story 07
+As a website user
+I want to be able to select from a drop down list how many of the Fibonacci sequence to plot on the chart and show in the table on `home/index.php`
+So that I can wow others with my maths knowledge.
+
+_Acceptance criteria_
+1. Default to the first 10 numbers of the Fibonacci sequence when the page is loaded.
+2. From a drop down list numbering 1-50, when the user changes the selected number refresh the chart and table with that many figures from the Fibonacci sequence requested from the API. 
