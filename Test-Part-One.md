@@ -8,7 +8,7 @@ Given an array of _natural numbers_, generate an array containing the product of
 
 Examples:
 * for the array [3, 2, 7] the expected return array would be [14, 21, 6].
-* for the array [2, 1, 4] the expected return array would be [5, 8, 4].
+* for the array [2, 1, 4] the expected return array would be [4, 8, 2].
 
 ## Instructions
 
